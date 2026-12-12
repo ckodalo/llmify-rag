@@ -12,6 +12,10 @@ venv/
 .env.*
 !.env.example
 
+# Local uploads and ChromaDB index
+/data/uploads/
+/chroma_db/
+
 # Build and coverage output
 build/
 dist/
